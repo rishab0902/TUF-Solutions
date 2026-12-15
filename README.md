@@ -6,18 +6,19 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **2** | 0 | 2 | 0 | `2026-12-15` |
+| **3** | 0 | 3 | 0 | `2026-12-15` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (2)
+### DSA (3)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [Kadane's Algorithm](./DSA/Arrays/kadane's-algorithm) | [CPP](./DSA/Arrays/kadane's-algorithm/solution.cpp) | 🟡 Medium | `Arrays` | `2026-12-15` |
 | 0002 | [Majority Element-I](./DSA/Arrays/majority-element-i) | [Solution-4](./DSA/Arrays/majority-element-i/Solution-4.cpp) | 🟡 Medium | `Arrays` | `2026-12-15` |
+| 0003 | [Majority Element-II](./DSA/Arrays/majority-element-ii) | [CPP](./DSA/Arrays/majority-element-ii/solution.cpp) | 🟡 Medium | `Arrays` | `2026-12-15` |
 
 ---
 
